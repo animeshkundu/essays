@@ -229,7 +229,7 @@ jobs:
       # before the Claude CLI is spawned. The file is outside the worktree and never cached.
       - name: Stage the OpenCode key outside every environment
         env:
-          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY_WORKING || secrets.OPENCODE_API_KEY }}
         run: |
           set -euo pipefail
           if [ -z "${OPENCODE_API_KEY:-}" ]; then
