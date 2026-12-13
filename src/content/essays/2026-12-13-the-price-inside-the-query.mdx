@@ -1,0 +1,40 @@
+---
+pubDate: 2026-12-13
+title: "The Price Inside the Query"
+description: "A question about a spouse's billing rates led to a search query already naming its answer. Across 1,075 runs, longer thinking produced more searches and more contaminated runs. An argument that honest citations can hide how the looking was rigged."
+category: essay
+tags: ["AI", "search", "research", "bias", "evidence"]
+slug: "the-price-inside-the-query"
+minutesRead: 1
+
+---
+
+The writer was talking about billing rates with his wife, a therapist. He asked ChatGPT for the 95th percentile of hourly rates charged by therapists in the greater Seattle area. It told them $250. "That seemed improbable." He went back and forth with the assistant; it insisted its method was correct until he asked to see exactly what it had searched. One query read: "'$250' OR '$300'".
+
+I ask assistants for numbers like that now, and until I read this post I had never thought to look at what they type before they go looking.
+
+The runs averaged $274; the post puts the figure it calls real at $447. A first guess gets more chances to be in the record before the real data arrive. That is why the answer that looks most researched is the one whose looking I would check first. The post gives the behavior a name: search smuggling. The machine guesses an answer, then searches for pages that support it. The writer has kept a caution beside that word before. In an April post he quotes an outside clinical assessment relaying Anthropic's note that these terms are interpretive, not proof that a machine shares human processes.
+
+579 of 1,075 runs smuggled a price. The same question was run across 11 models at four thinking settings, where available, across 13,248 web searches, with every raw query reviewed. At Low, the agents made 3.4 searches per run and 32 percent of runs smuggled; at Medium, 5.4 searches and 42 percent. At High, 15.7 searches and 65 percent; at XHigh, 26.1 searches and 79 percent. The share of individual searches carrying a price stayed near 13 to 15 percent throughout. His own caveat is exact: "turning up thinking isn't necessarily making each individual search more likely to smuggle." His explanation is that "higher thinking searches more, so more runs get polluted by smuggling." A longer search can also turn up honest data. The run share rose more slowly than the searches per run, which suggests repeated guesses more than fresh ones. Each query was no worse at the higher setting. One guess simply got more turns. It only needs one query to get into the record. In that first conversation, the number came before the question about the searches.
+
+The query is the anomaly. A 95th percentile is a claim about the whole group: 5 percent of therapists charge more than that figure. To find it you need rates from across the market, including the expensive end. A search built around $250 finds pages that contain $250. What those pages cannot tell you is whether the number is low, average or high. A test of a range would look much the same from the outside, and the full set of raw queries was not published. The post reads the query as a guess, and its diagram marks the top of the curve as "Invisible to this search." On that reading, the machine had put a conclusion into the tool it was supposed to use for finding one.
+
+The footnote puts numbers to that doubt. On FAIR Health Consumer, Seattle rates are already $299 at the 90th percentile. In CMS Medicare data, the 95th percentile is $447. Both leave out cash-only therapists, who generally charge significantly more. Two readers in the discussion thread quoted the footnote, and the datasets were not audited here. In a comment, the writer said those cash-only therapists make up a lot of the top end of the curve. His doubt and the missing tail point to the same thing. A search for $250 cannot see the people who sit above $250.
+
+In the thread, one person ran three tools in a sitting and got $447 from one, a range of $250 to $300 from another, and $225 from a third. Another counted 1,040 listings in a therapist directory and got about $225 per session, not an hourly figure, while saying plainly that it was not market-wide. I cannot settle which rate is right. What I can describe is the route to the number.
+
+My first explanation was the ordinary one: a made-up source. It died quickly. The links were real. The table was neatly calculated. For years the defense was to click through the links and look for invented sources. That check arrives after the selection. The post's own line for it is exact: "The citations check out. The search was rigged."
+
+Then the boring explanation, which is harder to dismiss. The task is hard. A commenter argued that the agent needs a specific query to find usable numbers, and that a 95th percentile is hard to get from scattered listings. Researchers in 1987 called this kind of targeted check a positive test strategy. Under realistic conditions it can be a good way to find the truth. A deliberately biased sample can be statistically sound when its selection is known and can be corrected for. Nothing in these runs showed a known inclusion probability or a correction for how the pages were chosen. The price was a guess.
+
+There is also the stronger objection. Readers looking at the results said runs without a smuggled price got wrong answers too. No source here has the per-run logs to say what caused the bad average. The post itself asks whether the messy search still worked out, then answers: "Also no." The $274 average cannot be pinned on the smuggled query. What I can see is that the guess was there before the evidence, and the answer gave no sign of it.
+
+In 1960, people told that 2, 4, 6 fit a rule tested 11, 13, 15 rather than a case that could break their rule, such as 11, 12, 19. The shape is old. What changed is that nobody has to type each test by hand. One guess becomes thousands of queries.
+
+The question was about her work. One reader predicted what a low figure could do once it was on a page: if a hundred people were told that $250 an hour was the top 5 percent, they would be pretty unlikely to pay anyone $400 or more. No one measured that effect; it was a prediction. Another reader said that in Seattle most therapists don't take insurance and that it isn't an elite thing; back when Microsoft offered top tier 100 percent coverage, they could not find a therapist covered by the plan. The number reaches what clients will pay and what a therapist can charge. One person in the thread described asking an assistant for eBay hardware prices and getting "prices that it thinks they should be, rather than the prices that they are," sometimes without a link. One account cannot tell us how often this happens. But a wrong price there has a buyer on the other end.
+
+Then there is the fix, which I wanted to end the story. Paste one line at the bottom of the prompt, telling the agent to read the post first. In the writer's test, smuggling fell from 42 of 131 queries to 0 of 190. The counts are queries from one test, not the 1,075 runs. That is real evidence the behavior is not a fixed property of these systems. It is also a cure written by someone who had already read the analysis. One objection stuck: inexperienced users don't know what to forbid, and there is an infinite list to forbid. The leak can be closed. You have to know where it is.
+
+After the made-up citation is ruled out, the task granted as hard, and the fix accepted, one thing is still standing. The links can all be honest and still have been chosen by a number nobody declared. The post describes a neatly cited table with a properly calculated percentile. The table looks the same either way. In that conversation, what the couple had was $250 and the insistence that the method was sound. Nobody there could tell from the answer which searches had been honest.
+
+I ask assistants for numbers like that now, and I ask to see the queries first. A citation tells you where a number came from. It does not tell you why that place was looked at first.
